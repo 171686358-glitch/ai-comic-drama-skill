@@ -42,7 +42,7 @@ A Skill is a structured playbook for an AI agent. Give `SKILL.md` to your assist
 | 客户沟通与接单话术（把漫剧做成服务卖） | ❌ | ✅ |
 | 后续更新 | 不保证 | ✅ 免费更新 |
 
-完整版获取方式：【闲鱼商品链接占位符：发布前替换为实际链接】
+完整版获取方式（闲鱼，149 元）：[AI 漫剧制作 Skill 完整版](https://www.goofish.com/item?id=1111333462522)
 
 > 说明：免费版足够跑通第一集；完整版解决的是"批量稳定产出"和"接单变现"的效率问题。按需选择，不必强求。
 
